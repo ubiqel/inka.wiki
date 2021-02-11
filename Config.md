@@ -1,15 +1,15 @@
-## Options
+# Options
 
-- `defaults.profile` - Anki profile to which cards will be added. If you haven't provided value for this option and you have multiple profiles, inka will ask you which profile should it use at startup. This option doesn't have value by default. 
+- `defaults.profile` - Anki profile to which cards will be added. If you haven't provided value for this option and you have multiple profiles, inka will ask you which profile should it use at startup. This option doesn't have default value.
 - `defaults.deck` - Anki deck to use, if you didn't specify deck for the section. Default value is `Default`.
-- `defaults.folder` -
-- `anki.note_type` -
-- `anki.front_field` -
-- `anki.back_field` -
-- `anki_connect.port` -
+- `defaults.folder` - the path to the folder which is used if you don't pass the `PATH` argument to `collect` command. This option doesn't have default value.
+- `anki.note_type` - the name of the note type used to create cards. By default it's value is `Basic`.
+- `anki.front_field` - the name of the front field of the note type. By default it's value is `Front`. 
+- `anki.back_field` - the name of the back field of the note type. By default it's value is `Back`.
+- `anki_connect.port` - the port used by Anki Connect. By default it's value is `8765`.
 
 
-## Interaction with config
+# Interaction with config
 
 You can interact with the config via the `config` command.
 
@@ -28,7 +28,5 @@ defaults.folder =
 anki.note_type = Basic
 anki.front_field = Front
 anki.back_field = Back
-anki_connect.port = 
+anki_connect.port = 8765
 ```
-
-
