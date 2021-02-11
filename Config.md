@@ -30,3 +30,32 @@ anki.front_field = Front
 anki.back_field = Back
 anki_connect.port = 8765
 ```
+---
+
+To see value of an individual option, pass its name as the argument:
+
+```commandline
+inka config defaults.deck
+```
+
+*Example output*:
+
+```commandline
+Default
+```
+
+---
+
+To change the value of the option, pass the options name as the first argument and the new value as the second:
+
+```commandline
+inka config defaults.folder /home/user/my_folder
+```
+
+---
+
+To reset config to default state, use `-r/--reset` flag:
+
+```commandline
+inka config -r
+```
