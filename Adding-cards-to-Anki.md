@@ -1,0 +1,31 @@
+For adding cards `collect` command is used.
+
+Add cards from the file: 
+
+```commandline
+inka collect path/to/cards.md
+```
+
+Or from all *Markdown* files in a directory:
+
+```commandline
+inka collect path/to/directory
+```
+
+By default, the program doesn't search for files in subdirectories. To enable this behavior, you must use the `-r/--recursive` flag:
+
+```commandline
+inka collect -r path/to/directory
+```
+
+You can also specify multiple paths at once:
+
+```commandline
+inka collect path/to/cards.md path/to/directory
+```
+
+If you have multiple profiles and you set one as a default in the config, you can use `-p/--prompt` flag to show dialog for choosing profile:
+
+```commandline
+inka collect -p path/to/directory
+```
