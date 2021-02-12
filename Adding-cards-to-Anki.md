@@ -10,7 +10,7 @@ inka collect path/to/cards.md
 
 ---
 
-Or from all *Markdown* files in a directory:
+Add cards from all *Markdown* files in a directory:
 
 ```commandline
 inka collect path/to/directory
@@ -26,7 +26,7 @@ inka collect -r path/to/directory
 
 ---
 
-You can also specify multiple paths at once:
+You can also pass multiple paths at once:
 
 ```commandline
 inka collect path/to/cards.md path/to/directory
