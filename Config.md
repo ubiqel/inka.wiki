@@ -13,6 +13,8 @@
 
 You can interact with the config via the `config` command.
 
+---
+
 To list all config options, use the `-l/--list` flag:
 
 ```commandline
