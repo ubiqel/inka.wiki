@@ -34,7 +34,7 @@ inka collect path/to/cards.md path/to/directory
 
 ---
 
-If you have multiple profiles and you have set one as the default in the config, you can use `-p/--prompt` flag to show a dialog for choosing a profile:
+If you have multiple profiles and you have set one as the default in the [config](https://github.com/lazy-void/Inka/wiki/Config), you can use `-p/--prompt` flag to show a dialog for choosing a profile:
 
 ```commandline
 inka collect -p path/to/directory
