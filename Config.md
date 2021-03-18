@@ -1,4 +1,6 @@
-# Options
+Config file contained inside package folder and named `config.ini`.
+
+## Options
 
 - `defaults.profile` - Anki profile to which cards will be added. If you haven't provided value for this option and you have multiple profiles, inka will ask you which profile should it use at startup. This option doesn't have default value.
 - `defaults.deck` - Anki deck to use, if you didn't specify deck for the section. Default value is `Default`.
@@ -9,7 +11,7 @@
 - `anki_connect.port` - the port used by Anki Connect. By default it's value is `8765`.
 
 
-# Interaction with config
+## Interaction with config
 
 You can interact with the config via the `config` command.
 
