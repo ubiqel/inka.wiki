@@ -41,6 +41,6 @@ To change the style, you need to change the `highlight.style` [config option](ht
 
 Styles are downloaded from the Internet, so you must have an Internet connection to change the style.
 
-## Support other languages
+## Support for other languages
 
 By default, only those languages that **highlight.js** considers *common* are supported. If you want highlighting to work on other languages, you must manually [download](https://highlightjs.org/download/) custom `highlight.pack.js` file, rename it to `_hl.pack.js` and place it in your Anki media folder.
