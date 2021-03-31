@@ -43,4 +43,12 @@ Styles are downloaded from the Internet, so you must have an Internet connection
 
 ## Support for other languages
 
-By default, only those languages that **highlight.js** considers *common* are supported. If you want highlighting to work on other languages, you must manually [download](https://highlightjs.org/download/) custom `highlight.pack.js` file, rename it to `_hl.pack.js` and place it in your Anki media folder.
+By default, only those languages that [highlight.js](https://highlightjs.org) considers *common* are supported. If you want highlighting to work on other languages, you must manually [download](https://highlightjs.org/download/) custom `highlight.pack.js` file, rename it to `_hl.pack.js` and place it in your Anki media folder.
+
+## How does it work
+
+As mentioned higher, [highlight.js](https://highlightjs.org) is used to highlight code blocks. It consists of two components: style and library.
+
+Library downloaded only once and placed in Anki media folder with the name `_hl.pack.js`. This library then linked from your `Front` and `Back` fields of Anki note type (the one specified in `anki.note_type` [config option](https://github.com/lazy-void/inka/wiki/Config)). Then short script is added to the same fields to start *coloring* code blocks.
+
+Style downloaded each time [config option](https://github.com/lazy-void/inka/wiki/Config) `highlight.style` is changed and then placed into your note type styling. 
