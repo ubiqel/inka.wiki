@@ -22,7 +22,7 @@ Tags: learning life-questions
 
 If you then use **inka** on the same file, it will send all changes (if any) in cards to Anki.
 
-> :warning: Sync from Anki to your *markdown* file is not implemented and probably won't be, because there are many pitfalls in the process. This means that any changes to card in Anki will be overwritten during next sync.
+> :warning: Sync from Anki to your *markdown* file is not implemented and probably won't be, because there are many pitfalls in the process. This means that any changes to card in Anki will be overwritten during next sync. If you delete a card in Anki but not in a file, the next time you sync, you will receive an error that the card was not found by its ID.
 
 If you already have some of your cards from *markdown* file in Anki and want to enable sync for them (or you accidentally deleted IDs yourself), use `-u/--update-ids` flag with `collect` command:
 
