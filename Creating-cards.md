@@ -29,4 +29,4 @@ deck name isn't specified, then the one from the [config](https://github.com/laz
 used (`Default` by default). The deck name is written after `Deck:`, and tags for all cards after `Tags:` with spaces
 between each tag.
 
-Image used in the card is copied to Anki media folder. If another image with the same name already exists, you image will be renamed (a large random number will be added as prefix).
+Image used in the card is copied to Anki media folder. If another image with the same name already exists, an error will occur.
