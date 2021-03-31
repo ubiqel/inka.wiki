@@ -25,6 +25,7 @@ Markdown code blocks are styled when card is added to Anki. It looks like this:
 > ```
 
 ---
-
-
 ```
+
+[[/images/code-highlight.png|highlighted code in card]]
+
