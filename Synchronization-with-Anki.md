@@ -1,4 +1,4 @@
-After the cards are added to Anki, **inka** will write an html comment with the Anki card ID:
+After the cards are added to Anki, **inka** will add an html comment to each card with the Anki card ID:
 
 ```markdown
 ---
