@@ -33,13 +33,15 @@ Markdown code blocks are styled when card is added to Anki. For example:
 
 Highlighting is done using [highlight.js](https://highlightjs.org). So you can use whatever [style](https://highlightjs.org/static/demo/) it supports.
 
+The style is applied to the Anki note type, so you can't have different styles for each card.
+
 To change the style, you need to change the `highlight.style` [config option](https://github.com/lazy-void/inka/wiki/Config). The value should be the name of the style file from the [highlight.js repository](https://github.com/highlightjs/highlight.js/tree/main/src/styles) without the `.css` extension. For example:
 - `agate.css` => `agate`
 - `kimbie.dark.css` => `kimbie.dark`
 - `qtcreator_dark.css` => `qtcreator_dark`
 - `solarized-light.css` => `solarized-light`
 
-Styles are downloaded from the Internet, so you must have an Internet connection to change the style.
+To apply style you need to run `inka collect` command on whatever file/folder you want. Styles are downloaded from the Internet, so you must have a working Internet connection.
 
 ## Support for other languages
 
@@ -51,4 +53,4 @@ As mentioned higher, [highlight.js](https://highlightjs.org) is used to highligh
 
 Library downloaded only once and placed in Anki media folder with the name `_hl.pack.js`. This library then linked from your `Front` and `Back` fields of Anki note type (the one specified in `anki.note_type` [config option](https://github.com/lazy-void/inka/wiki/Config)). Then short script is added to the same fields to start *coloring* code blocks.
 
-Style downloaded each time [config option](https://github.com/lazy-void/inka/wiki/Config) `highlight.style` is changed and then placed into your note type styling. 
+Style downloaded each time [config option](https://github.com/lazy-void/inka/wiki/Config) `highlight.style` is changed and then placed into your note type styling field.
