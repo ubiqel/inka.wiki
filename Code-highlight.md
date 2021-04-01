@@ -49,8 +49,8 @@ By default, only those languages that [highlight.js](https://highlightjs.org) co
 
 ## How does it work
 
-As mentioned higher, [highlight.js](https://highlightjs.org) is used to highlight code blocks. It consists of two components: style and library.
+As mentioned above, [highlight.js](https://highlightjs.org) is used to highlight code blocks. It consists of two components: a style and a library.
 
-Library downloaded only once and placed in Anki media folder with the name `_hl.pack.js`. This library then linked from your `Front` and `Back` fields of Anki note type (the one specified in `anki.note_type` [config option](https://github.com/lazy-void/inka/wiki/Config)). Then short script is added to the same fields to start *coloring* code blocks.
+The library is downloaded only once and placed in Anki media folder named `_hl.pack.js`. This library is then referenced by the `Front` and `Back` fields of the Anki note type (the one specified in `anki.note_type` [config option](https://github.com/lazy-void/inka/wiki/Config)). At the end, a short script is added to the same fields to start *coloring* code blocks.
 
 Style downloaded each time [config option](https://github.com/lazy-void/inka/wiki/Config) `highlight.style` is changed and then placed into your note type styling field.
