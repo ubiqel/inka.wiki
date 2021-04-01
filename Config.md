@@ -34,6 +34,7 @@ anki.note_type = Basic
 anki.front_field = Front
 anki.back_field = Back
 anki_connect.port = 8765
+highlight.style = monokai
 ```
 ---
 
