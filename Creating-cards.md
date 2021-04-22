@@ -28,21 +28,41 @@ You can create any number of such sections in the file.
 ```markdown
 ## Topic
 
-my text
+ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse scelerisque est diam, sit amet sollicitudin sem iaculis nec. 
 
-and images ![img](image.png)
+Vestibulum nec ligula feugiat, venenatis ligula et, mollis eros. Quisque condimentum pulvinar elit, id condimentum erat dignissim vitae. 
+
+Quisque finibus posuere tincidunt. Vivamus auctor mollis lectus, eu rutrum nulla euismod at. Mauris finibus et nibh sed vehicula. Aliquam 
+
+vehicula vitae velit vel egestas. Integer bibendum erat a tristique volutpat. Quisque id placerat massa. 
 
 ---
 
-more of my text
+ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse scelerisque est diam, sit amet sollicitudin sem iaculis nec. 
+
+Vestibulum nec ligula feugiat, venenatis ligula et, mollis eros. Quisque condimentum pulvinar elit, id condimentum erat dignissim vitae. 
+
+Quisque finibus posuere tincidunt. Vivamus auctor mollis lectus, eu rutrum nulla euismod at. Mauris finibus et nibh sed vehicula. Aliquam 
+
+vehicula vitae velit vel egestas. Integer bibendum erat a tristique volutpat. Quisque id placerat massa. 
 
 ---
 
 1. Card with {cloze}
 
+2. Front
+
+> Back
+
 ---
 
-more text
+ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse scelerisque est diam, sit amet sollicitudin sem iaculis nec. 
+
+Vestibulum nec ligula feugiat, venenatis ligula et, mollis eros. Quisque condimentum pulvinar elit, id condimentum erat dignissim vitae. 
+
+Quisque finibus posuere tincidunt. Vivamus auctor mollis lectus, eu rutrum nulla euismod at. Mauris finibus et nibh sed vehicula. Aliquam 
+
+vehicula vitae velit vel egestas. Integer bibendum erat a tristique volutpat. Quisque id placerat massa. 
 
 ---
 ```
@@ -54,17 +74,31 @@ more text
 
 ---
 
-my text
+ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse scelerisque est diam, sit amet sollicitudin sem iaculis nec. 
 
-and images ![img](image.png)
+Vestibulum nec ligula feugiat, venenatis ligula et, mollis eros. Quisque condimentum pulvinar elit, id condimentum erat dignissim vitae. 
+
+Quisque finibus posuere tincidunt. Vivamus auctor mollis lectus, eu rutrum nulla euismod at. Mauris finibus et nibh sed vehicula. Aliquam 
+
+vehicula vitae velit vel egestas. Integer bibendum erat a tristique volutpat. Quisque id placerat massa. 
 
 ---
 
-more of my text
+ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse scelerisque est diam, sit amet sollicitudin sem iaculis nec. 
+
+Vestibulum nec ligula feugiat, venenatis ligula et, mollis eros. Quisque condimentum pulvinar elit, id condimentum erat dignissim vitae. 
+
+Quisque finibus posuere tincidunt. Vivamus auctor mollis lectus, eu rutrum nulla euismod at. Mauris finibus et nibh sed vehicula. Aliquam 
+
+vehicula vitae velit vel egestas. Integer bibendum erat a tristique volutpat. Quisque id placerat massa. 
 
 ---
 
 1. Card with {cloze}
+
+2. Front
+
+> Back
 
 ---
 ```
@@ -159,6 +193,17 @@ Tags: learning life-questions
 Here the deck is `Life Questions` and the tags are `learning` and `life-questions`.
 
 ## Images in cards
+
+```markdown
+---
+
+1. If it looks like a duck, swims like a duck, and quacks like a duck, then what is it?
+
+> It is a duck!
+> ![duck](duck_image.png)
+
+---
+```
 
 If you have markdown links to images in your Front/Back or Cloze cards, **inka** will copy those images to Anki media folder and convert the link to the format suitable for Anki.
 
