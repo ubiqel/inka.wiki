@@ -120,11 +120,11 @@ span multiple lines.
 ---
 ```
 
-Every question starts with number followed by period (e.g. `1.`, `2.` - markdown ordered list syntax) and every line of the answer starts with `>` (markdown quote syntax). Question and answer can span multiple lines.
+Every question starts with number followed by period (e.g. `1.`, `2.` - Markdown ordered list syntax) and every line of the answer starts with `>` (Markdown quote syntax). Question and answer can span multiple lines.
 
 ## Cloze cards
 
-Same as Front/Back cards, Cloze cards start with number followed by period (markdown ordered list syntax).
+Same as Front/Back cards, Cloze cards start with number followed by period (Markdown ordered list syntax).
 
 ```markdown
 ---
@@ -194,6 +194,6 @@ Here the deck is `Life Questions` and the tags are `learning` and `life-question
 ---
 ```
 
-If you have markdown links to images in your Front/Back or Cloze cards, **inka** will copy those images to Anki media folder and convert the link to the format suitable for Anki.
+If you have Markdown links to images in your Front/Back or Cloze cards, **inka** will copy those images to Anki media folder and convert the link to the format suitable for Anki.
 
 If another image with the same name already exists in Anki media folder, an error will occur.
