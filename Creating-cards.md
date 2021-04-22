@@ -32,10 +32,6 @@ You can create any number of such sections in the file.
 
 Vestibulum nec ligula feugiat, venenatis ligula et, mollis eros. Quisque condimentum pulvinar elit, id condimentum erat dignissim vitae. 
 
-Quisque finibus posuere tincidunt. Vivamus auctor mollis lectus, eu rutrum nulla euismod at. Mauris finibus et nibh sed vehicula. Aliquam 
-
-vehicula vitae velit vel egestas. Integer bibendum erat a tristique volutpat. Quisque id placerat massa. 
-
 ---
 
  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse scelerisque est diam, sit amet sollicitudin sem iaculis nec. 
@@ -44,7 +40,6 @@ Vestibulum nec ligula feugiat, venenatis ligula et, mollis eros. Quisque condime
 
 Quisque finibus posuere tincidunt. Vivamus auctor mollis lectus, eu rutrum nulla euismod at. Mauris finibus et nibh sed vehicula. Aliquam 
 
-vehicula vitae velit vel egestas. Integer bibendum erat a tristique volutpat. Quisque id placerat massa. 
 
 ---
 
@@ -78,19 +73,13 @@ vehicula vitae velit vel egestas. Integer bibendum erat a tristique volutpat. Qu
 
 Vestibulum nec ligula feugiat, venenatis ligula et, mollis eros. Quisque condimentum pulvinar elit, id condimentum erat dignissim vitae. 
 
-Quisque finibus posuere tincidunt. Vivamus auctor mollis lectus, eu rutrum nulla euismod at. Mauris finibus et nibh sed vehicula. Aliquam 
-
-vehicula vitae velit vel egestas. Integer bibendum erat a tristique volutpat. Quisque id placerat massa. 
-
 ---
 
  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse scelerisque est diam, sit amet sollicitudin sem iaculis nec. 
 
 Vestibulum nec ligula feugiat, venenatis ligula et, mollis eros. Quisque condimentum pulvinar elit, id condimentum erat dignissim vitae. 
 
-Quisque finibus posuere tincidunt. Vivamus auctor mollis lectus, eu rutrum nulla euismod at. Mauris finibus et nibh sed vehicula. Aliquam 
-
-vehicula vitae velit vel egestas. Integer bibendum erat a tristique volutpat. Quisque id placerat massa. 
+Quisque finibus posuere tincidunt. Vivamus auctor mollis lectus, eu rutrum nulla euismod at. Mauris finibus et nibh sed vehicula.
 
 ---
 
