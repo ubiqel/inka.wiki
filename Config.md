@@ -5,11 +5,13 @@ Config file contained inside package folder and named `config.ini`.
 - `defaults.profile` - Anki profile to which cards will be added. If you haven't provided value for this option and you have multiple profiles, inka will ask you which profile should it use at startup. This option doesn't have default value.
 - `defaults.deck` - Anki deck to use, if you didn't specify deck for the section. Default value is `Default`.
 - `defaults.folder` - the path to the folder which is used if you don't pass the `PATH` argument to `collect` command. This option doesn't have default value.
-- `anki.note_type` - the name of the note type used to create cards. The default value is `Basic`.
-- `anki.front_field` - the name of the front field of the note type. The default value is `Front`. 
-- `anki.back_field` - the name of the back field of the note type. The default value is `Back`.
+- `anki.basic_type` - the name of the note type used to create Front/Back cards. The default value is `Basic`.
+- `anki.front_field` - the name of the front field of the Front/Back note type. The default value is `Front`. 
+- `anki.back_field` - the name of the back field of the Front/Back note type. The default value is `Back`.
+- `anki.cloze_type` - the name of the note type used to create Cloze cards. The default value is `Cloze`.
+- `anki.cloze_field` - the name of the field of the Cloze note type. The default value is `Text`. 
 - `anki_connect.port` - the port used by Anki Connect. The default value is `8765`.
-- `highlight.style` - style used to [highlight](https://github.com/lazy-void/inka/wiki/Code-highlight) code blocks. The default value is `monokai`.
+- `highlight.style` - style that is used to [highlight](https://github.com/lazy-void/inka/wiki/Code-highlight) code blocks. The default value is `monokai`.
 
 
 ## Interaction with config
@@ -30,11 +32,14 @@ inka config -l
 defaults.profile = 
 defaults.deck = Default
 defaults.folder = 
-anki.note_type = Basic
+anki.basic_type = Basic
 anki.front_field = Front
 anki.back_field = Back
+anki.cloze_type = Cloze
+anki.cloze_field = Text
 anki_connect.port = 8765
 highlight.style = monokai
+
 ```
 ---
 
@@ -60,7 +65,7 @@ inka config defaults.folder /home/user/my_folder
 
 ---
 
-To reset config to default state, use `-r/--reset` flag:
+To reset the config to its default state, use `-r/--reset` flag:
 
 ```commandline
 inka config -r
