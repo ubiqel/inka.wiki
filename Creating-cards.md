@@ -181,7 +181,7 @@ Tags: learning life-questions
 
 Here the deck is `Life Questions` and the tags are `learning` and `life-questions`.
 
-## Images in cards
+## Images
 
 ```markdown
 ---
