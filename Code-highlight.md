@@ -27,7 +27,7 @@ Markdown code blocks are styled when card is added to Anki. For example:
 2. The subclause {1::`GROUPING SETS`} of `GROUP BY` clause in *SQL* allows {2::to specify several grouping sets at once, optimizing the query}.
 
 {1::
-```sql
+\```sql
 SELECT
     brand,
     segment,
@@ -36,11 +36,11 @@ FROM
     sales
 GROUP BY
     GROUPING SETS (
-		(brand, segment),
-		(brand),
-		(segment),
-		()
-	);
+                (brand, segment),
+                (brand),
+                (segment),
+                ()
+        );
 \```
 }
 
@@ -49,6 +49,8 @@ GROUP BY
 
 [[/images/code-highlight.png|highlighted code in card]]
 [[/images/code-highlight2.png|another highlighted code in card]]
+
+I had to escape (with `\`) the beginning and end of the `sql` code block, because otherwise I would not be able to put it into the Markdown code block that is on this page. In a real situation, this is not necessary. 
 
 ## Changing style
 
