@@ -5,7 +5,7 @@ Markdown code blocks are styled when card is added to Anki. For example:
 
 1. How to create a parameterized decorator in *Python*?
 
-> You have to wrap the decorator function inside another function that will take arguments and return a decorator: 
+> You have to wrap the decorator function inside another function that will take arguments and return a decorator:
 >
 > ```python
 > def check_non_negative(index):
@@ -18,16 +18,37 @@ Markdown code blocks are styled when card is added to Anki. For example:
 >             return f(*args, **kwargs)
 >         return wrap
 >     return validator
-> 
+>
 > @check_non_negative(1)
 > def create_list(value, size):
 >     return [value] * size
 > ```
 
+2. The subclause {1::`GROUPING SETS`} of `GROUP BY` clause in *SQL* allows {2::to specify several grouping sets at once, optimizing the query}.
+
+{1::
+```sql
+SELECT
+    brand,
+    segment,
+    SUM(quantity)
+FROM
+    sales
+GROUP BY
+    GROUPING SETS (
+		(brand, segment),
+		(brand),
+		(segment),
+		()
+	);
+\```
+}
+
 ---
 ```
 
 [[/images/code-highlight.png|highlighted code in card]]
+[[/images/code-highlight2.png|another highlighted code in card]]
 
 ## Changing style
 
