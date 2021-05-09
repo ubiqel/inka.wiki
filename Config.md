@@ -29,18 +29,31 @@ inka config -l
 *Example output*:
 
 ```commandline
-defaults.profile = 
-defaults.deck = Default
-defaults.folder = 
-anki.basic_type = Inka Basic
-anki.front_field = Front
-anki.back_field = Back
-anki.cloze_type = Inka Cloze
-anki.cloze_field = Text
-anki_connect.port = 8765
-highlight.style = monokai
-
+┏━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃ Option            ┃ Value      ┃
+┡━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│ defaults.profile  │            │
+├───────────────────┼────────────┤
+│ defaults.deck     │ Default    │
+├───────────────────┼────────────┤
+│ defaults.folder   │            │
+├───────────────────┼────────────┤
+│ anki.basic_type   │ Inka Basic │
+├───────────────────┼────────────┤
+│ anki.front_field  │ Front      │
+├───────────────────┼────────────┤
+│ anki.back_field   │ Back       │
+├───────────────────┼────────────┤
+│ anki.cloze_type   │ Inka Cloze │
+├───────────────────┼────────────┤
+│ anki.cloze_field  │ Text       │
+├───────────────────┼────────────┤
+│ anki_connect.port │ 8765       │
+├───────────────────┼────────────┤
+│ highlight.style   │ monokai    │
+└───────────────────┴────────────┘
 ```
+
 ---
 
 To see value of an individual option, pass its name as the argument:
