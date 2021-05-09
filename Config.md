@@ -32,10 +32,10 @@ inka config -l
 defaults.profile = 
 defaults.deck = Default
 defaults.folder = 
-anki.basic_type = Basic
+anki.basic_type = Inka Basic
 anki.front_field = Front
 anki.back_field = Back
-anki.cloze_type = Cloze
+anki.cloze_type = Inka Cloze
 anki.cloze_field = Text
 anki_connect.port = 8765
 highlight.style = monokai
