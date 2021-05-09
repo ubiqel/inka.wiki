@@ -1,3 +1,7 @@
+**inka** will create custom note types for **Front/Back** (`Inka Basic`) and **Cloze** (`Inka Cloze`) notes. If you want to use different ones, you can change note types in the [config](https://github.com/lazy-void/inka/wiki/Config).
+
+## Commands
+
 For adding cards `collect` command is used.
 
 ---
@@ -46,4 +50,12 @@ If you have multiple profiles and you have set one as the default in the [config
 
 ```commandline
 inka collect -p path/to/directory
+```
+
+---
+
+If errors occur, the program will stop for you to read them. If you want to ignore them, use the `-i / - ignore-errors` flag:
+
+```commandline
+inka collect -i path/to/file.md
 ```
