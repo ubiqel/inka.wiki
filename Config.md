@@ -32,7 +32,7 @@ inka config -l
 ┏━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
 ┃ Option           ┃ Value      ┃
 ┡━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
-│ defaults.profile │ test       │
+│ defaults.profile │            │
 ├──────────────────┼────────────┤
 │ defaults.deck    │ Default    │
 ├──────────────────┼────────────┤
