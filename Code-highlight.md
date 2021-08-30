@@ -68,7 +68,7 @@ To apply style you need to run `inka collect` command on whatever file/folder yo
 
 ## Support for other languages
 
-By default, only those languages that [highlight.js](https://highlightjs.org) considers *common* are supported. If you want highlighting to work on other languages, you must manually [download](https://highlightjs.org/download/) custom `highlight.pack.js` file, rename it to `_hl.pack.js` and place it in your Anki media folder.
+By default, only those languages that [highlight.js](https://highlightjs.org) considers *common* are supported. If you want highlighting to work on other languages, you must manually [download](https://highlightjs.org/download/) custom `highlight.min.js` file, rename it to `_hl.pack.js` and place it in your Anki media folder.
 
 ## How does it work
 
