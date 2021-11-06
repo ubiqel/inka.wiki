@@ -1,4 +1,4 @@
-**inka** will create custom note types for **Front/Back** (`Inka Basic`) and **Cloze** (`Inka Cloze`) notes. If you want to use different ones, you can change note types in the [config](https://github.com/lazy-void/inka/wiki/Config).
+**inka** will create custom note types for **Front/Back** (`Inka Basic`) and **Cloze** (`Inka Cloze`) notes. If you want to use different ones, you can change note types in the [config](https://github.com/keiqu/inka/wiki/Config).
 
 ## Commands
 
@@ -38,7 +38,7 @@ inka collect path/to/cards.md path/to/directory
 
 ---
 
-If you added a default path to the [config](https://github.com/lazy-void/Inka/wiki/Config) option `defaults.folder`, it will be used if no `PATH` argument is passed:
+If you added a default path to the [config](https://github.com/keiqu/inka/wiki/Config) option `defaults.folder`, it will be used if no `PATH` argument is passed:
 
 ```commandline
 inka collect
@@ -46,7 +46,7 @@ inka collect
 
 ---
 
-If you have multiple profiles and you have set one as the default in the [config](https://github.com/lazy-void/Inka/wiki/Config), you can use `-p/--prompt` flag to show a dialog for choosing a profile:
+If you have multiple profiles and you have set one as the default in the [config](https://github.com/keiqu/inka/wiki/Config), you can use `-p/--prompt` flag to show a dialog for choosing a profile:
 
 ```commandline
 inka collect -p path/to/directory
