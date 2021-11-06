@@ -159,7 +159,7 @@ To avoid possible ordering problems after note was changed in file, **inka** wil
 
 ## Deck and Tags
 
-Inside the section, you can specify the name of the deck to which the cards will be added, and tags for the cards. If deck name isn't specified, then the one from the [config](https://github.com/lazy-void/inka/wiki/Config) is
+Inside the section, you can specify the name of the deck to which the cards will be added, and tags for the cards. If deck name isn't specified, then the one from the [config](https://github.com/keiqu/inka/wiki/Config) is
 used (`Default` by default). The deck name is written after `Deck:`, and tags for all cards after `Tags:` with spaces
 between each tag.
 
