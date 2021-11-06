@@ -58,7 +58,7 @@ Highlighting is done using [highlight.js](https://highlightjs.org). So you can u
 
 The style is applied to the Anki note type, so you can't have different styles for each card.
 
-To change the style, you need to change the `highlight.style` [config option](https://github.com/lazy-void/inka/wiki/Config). The value should be the name of the style file from the [highlight.js repository](https://github.com/highlightjs/highlight.js/tree/main/src/styles) without the `.css` extension. For example:
+To change the style, you need to change the `highlight.style` [config option](https://github.com/keiqu/inka/wiki/Config). The value should be the name of the style file from the [highlight.js repository](https://github.com/highlightjs/highlight.js/tree/main/src/styles) without the `.css` extension. For example:
 - `agate.css` => `agate`
 - `kimbie.dark.css` => `kimbie.dark`
 - `qtcreator_dark.css` => `qtcreator_dark`
@@ -74,6 +74,6 @@ By default, only those languages that [highlight.js](https://highlightjs.org) co
 
 As mentioned above, [highlight.js](https://highlightjs.org) is used to highlight code blocks. It consists of two components: a style and a library.
 
-The library is downloaded only once and placed in Anki media folder named `_hl.pack.js`. This library is then referenced by the `Front` and `Back` fields of the Anki note type (the one specified in `anki.note_type` [config option](https://github.com/lazy-void/inka/wiki/Config)). At the end, a short script is added to the same fields to start *coloring* code blocks.
+The library is downloaded only once and placed in Anki media folder named `_hl.pack.js`. This library is then referenced by the `Front` and `Back` fields of the Anki note type (the one specified in `anki.note_type` [config option](https://github.com/keiqu/inka/wiki/Config)). At the end, a short script is added to the same fields to start *coloring* code blocks.
 
-Style downloaded each time [config option](https://github.com/lazy-void/inka/wiki/Config) `highlight.style` is changed and then placed into your note type styling field.
+Style downloaded each time [config option](https://github.com/keiqu/inka/wiki/Config) `highlight.style` is changed and then placed into your note type styling field.
