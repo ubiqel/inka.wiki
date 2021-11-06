@@ -11,7 +11,7 @@ Config file contained inside package folder and named `config.ini`.
 - `anki.back_field` - the name of the back field of the Front/Back note type. The default value is `Back`.
 - `anki.cloze_type` - the name of the note type used to create Cloze cards. The default value is `Inka Cloze`.
 - `anki.cloze_field` - the name of the field of the Cloze note type. The default value is `Text`. 
-- `highlight.style` - style that is used to [highlight](https://github.com/lazy-void/inka/wiki/Code-highlight) code blocks. The default value is `monokai`.
+- `highlight.style` - style that is used to [highlight](https://github.com/keiqu/inka/wiki/Code-highlight) code blocks. The default value is `monokai`.
 
 
 ## Interaction with config
