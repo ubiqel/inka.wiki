@@ -1,4 +1,4 @@
-Config file contained inside package folder and named `config.ini`.
+Config file contained inside package folder and named `config.ini`. It is automatically created with default settings on first run (or if missing).
 
 ## Options
 
